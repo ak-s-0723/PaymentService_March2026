@@ -17,7 +17,9 @@ public class PaymentController {
 
     @PostMapping
     public String initiatePayment(@RequestBody InitiatePaymentDto initiatePaymentDto) {
-        return paymentService.getPaymentLink(initiatePaymentDto.getAmount(), initiatePaymentDto.getPaymentId(),initiatePaymentDto.getPhoneNumber(),initiatePaymentDto.getName());
-
+        return paymentService.getPaymentLink(initiatePaymentDto.getAmount(),
+                initiatePaymentDto.getPaymentId(),
+                initiatePaymentDto.getPhoneNumber(),
+                initiatePaymentDto.getName());
     }
 }

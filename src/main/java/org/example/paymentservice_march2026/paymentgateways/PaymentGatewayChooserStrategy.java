@@ -9,8 +9,11 @@ public class PaymentGatewayChooserStrategy {
     @Autowired
     private RazorpayPaymentGateway razorpayPaymentGateway;
 
+    @Autowired
+    private StripePaymentGateway stripePaymentGateway;
+
     public IPaymentGateway getBestPerformingPaymentGateway() {
         //Call Metrics Service and based on metrics return best payment gateway
-        return razorpayPaymentGateway;
+        return stripePaymentGateway;
     }
 }
