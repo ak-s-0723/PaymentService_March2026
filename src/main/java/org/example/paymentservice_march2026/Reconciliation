@@ -1,0 +1,19 @@
+Reconciliation -> Refund
+
+1. CRON Job at PaymentService side which will run once in 24 hours and for every
+pending payment, it will call Payment Gateway to get status of pending payment
+and if status is success there and failed at us, we will do refund.
+
+2. There will be another webhook API
+Pg -> Ps once in a week
+
+Id | name | amount | status
+
+
+
+-------------------------------------
+1. CallBack Url   and
+2. Webhook API for event   and
+3. CRON Job    and
+4. Another webhook API for summary   PG SENDS SUMMARY TO MERCHANT (E-COMMERCE)
+--------------------------------------
